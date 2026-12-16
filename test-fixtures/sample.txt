@@ -1,0 +1,3 @@
+Cyber Chef safe text fixture.
+Flag{th1s_is_a_f1xtur3}
+Contact: analyst@example.test
