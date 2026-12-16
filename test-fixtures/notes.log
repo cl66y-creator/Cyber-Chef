@@ -1,8 +1,0 @@
-2026-12-16T10:00:01Z INFO  sshd[2211]: Accepted publickey for analyst from 10.20.30.40 port 51422 ssh2
-2026-12-16T10:00:07Z INFO  sshd[2211]: pam_unix(sshd:session): session opened for user analyst(uid=1000) by (uid=0)
-2026-12-16T10:01:12Z WARN  sudo: analyst : TTY=pts/0 ; PWD=/home/analyst ; USER=root ; COMMAND=/usr/bin/cat /var/log/auth.log
-2026-12-16T10:02:44Z ERROR app[3310]: login failed for user admin from 203.0.113.9 (attempt 3 of 5)
-2026-12-16T10:03:02Z ERROR app[3310]: login failed for user admin from 203.0.113.9 (attempt 4 of 5)
-2026-12-16T10:03:19Z ERROR app[3310]: login failed for user admin from 203.0.113.9 (attempt 5 of 5)
-2026-12-16T10:03:20Z WARN  app[3310]: source 203.0.113.9 temporarily blocked for 15 minutes
-2026-12-16T10:05:00Z INFO  cron[900]: (root) CMD (/usr/local/bin/backup.sh)
